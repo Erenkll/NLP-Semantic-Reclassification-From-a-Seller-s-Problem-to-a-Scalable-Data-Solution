@@ -1,0 +1,14 @@
+# Core dependencies
+pandas==2.2.2
+numpy==1.26.4
+
+# Machine Learning & NLP
+scikit-learn==1.5.1
+sentence-transformers==2.6.1
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Utility
+tqdm==4.66.4
